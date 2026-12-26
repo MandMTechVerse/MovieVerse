@@ -7,9 +7,11 @@
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+
   <header>
-    <div class="brand">M&M<span>MovieVerse</span></div>
-    <input id="searchInput" class="search" type="search" placeholder="Search..." />
+    <div class="brand">Movie<span>Verse</span></div>
+    <input id="searchInput" class="search" type="search" placeholder="ရုပ်ရှင်နာမည် သို့မဟုတ် နှစ် ရှာရန်..." />
   </header>
 
   <main>
@@ -74,5 +76,8 @@
       render(filtered);
     });
   </script>
+
+  <!-- matrix.js ကို သီးခြားဖိုင်အနေနဲ့ ချိတ်ဆက်ထားသည် -->
+  <script src="./matrix.js"></script>
 </body>
 </html>
