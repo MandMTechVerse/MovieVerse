@@ -1,10 +1,10 @@
 [
   {
     "id": "m101",
-    "title": "Sample Movie One",
-    "year": "2025",
+    "title": "Harry Potter",
+    "year": "2026",
     "quality": "1080p",
-    "poster": "https://image.tmdb.org/t/p/w500/YOUR_POSTER_PATH_1.jpg"
+    "poster": "https://image.tmdb.org/t/p/w1280/2il5OG16kU50KCSwimSG26i4RCi.jpg"
   },
   {
     "id": "m102",
