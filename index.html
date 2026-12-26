@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MovieVerse</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">Movie<span>Verse</span></div>
+    <input id="searchInput" class="search" type="search" placeholder="ရုပ်ရှင်နာမည် သို့မဟုတ် နှစ် ရှာရန်..." />
+  </header>
+
+  <main>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <footer>
+    <p>Movie posters and metadata provided by TMDB API. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+  </footer>
+
+  <script>
+    const BOT_USERNAME = "your_movie_bot"; // ကိုယ့် Telegram bot username နဲ့ အစားထိုးပါ
+
+    const grid = document.getElementById("grid");
+    const searchInput = document.getElementById("searchInput");
+    let allMovies = [];
+
+    function render(list) {
+      if (!list.length) {
+        grid.innerHTML = `<p class="empty">ရှာဖွေမှုနဲ့ ကိုက်ညီတဲ့ ရုပ်ရှင် မတွေ့ပါ။</p>`;
+        return;
+      }
+
+      grid.innerHTML = list.map((m) => `
+        <article class="card">
+          <div class="poster-wrap">
+            <img src="${m.poster}" alt="${m.title}" loading="lazy" />
+            <div class="watch-overlay">
+              <a class="watch-btn" href="https://t.me/${BOT_USERNAME}?start=${m.id}" target="_blank" rel="noopener noreferrer">
+                Watch
+              </a>
+            </div>
+          </div>
+          <div class="meta">
+            <h3 class="title">${m.title}</h3>
+            <p class="sub">${m.year} • ${m.quality}</p>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    fetch("./movies.json")
+      .then((res) => {
+        if (!res.ok) throw new Error("Failed to load movies.json");
+        return res.json();
+      })
+      .then((data) => {
+        allMovies = Array.isArray(data) ? data : [];
+        render(allMovies);
+      })
+      .catch(() => {
+        grid.innerHTML = `<p class="empty">movies.json ကို ဖတ်မရပါ (Live Server သို့မဟုတ် GitHub Pages ပေါ်တင်ပြီး စမ်းပါ)။</p>`;
+      });
+
+    searchInput.addEventListener("input", (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      const filtered = allMovies.filter((m) =>
+        String(m.title).toLowerCase().includes(q) ||
+        String(m.year).toLowerCase().includes(q) ||
+        String(m.quality).toLowerCase().includes(q)
+      );
+      render(filtered);
+    });
+  </script>
+</body>
+</html>

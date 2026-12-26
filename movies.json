@@ -1,0 +1,23 @@
+[
+  {
+    "id": "m101",
+    "title": "Sample Movie One",
+    "year": "2025",
+    "quality": "1080p",
+    "poster": "https://image.tmdb.org/t/p/w500/YOUR_POSTER_PATH_1.jpg"
+  },
+  {
+    "id": "m102",
+    "title": "Night Runner",
+    "year": "2024",
+    "quality": "720p",
+    "poster": "https://image.tmdb.org/t/p/w500/YOUR_POSTER_PATH_2.jpg"
+  },
+  {
+    "id": "m103",
+    "title": "Silent Horizon",
+    "year": "2026",
+    "quality": "1080p",
+    "poster": "https://image.tmdb.org/t/p/w500/YOUR_POSTER_PATH_3.jpg"
+  }
+]
