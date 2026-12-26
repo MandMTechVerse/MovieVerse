@@ -1,23 +1,23 @@
 [
   {
-    "id": "m101",
-    "title": "Harry Potter",
-    "year": "2026",
+    "id": "m10003",
+    "title": "Harry Potter & the Prisoner of Azkaban",
+    "year": "2004",
     "quality": "1080p",
-    "poster": "https://image.tmdb.org/t/p/w1280/2il5OG16kU50KCSwimSG26i4RCi.jpg"
+    "poster": "https://image.tmdb.org/t/p/w1280/uXSJ1ZP4X5AJSBeCtPmuh10SswL.jpg"
   },
   {
-    "id": "m102",
-    "title": "Night Runner",
-    "year": "2024",
-    "quality": "720p",
-    "poster": "https://image.tmdb.org/t/p/w500/YOUR_POSTER_PATH_2.jpg"
+    "id": "m10002",
+    "title": "Harry Potter & the Chamber of Secrets",
+    "year": "2002",
+    "quality": "1080p",
+    "poster": "https://image.tmdb.org/t/p/w1280/31z69FoBRNoQ27k546IXJizFrUI.jpg"
   },
   {
-    "id": "m103",
-    "title": "Silent Horizon",
-    "year": "2026",
+    "id": "m10001",
+    "title": "Harry Potter & the Philosopher's Stone",
+    "year": "2001",
     "quality": "1080p",
-    "poster": "https://image.tmdb.org/t/p/w500/YOUR_POSTER_PATH_3.jpg"
+    "poster": "https://image.tmdb.org/t/p/w1280/8CowcviEyo0fnXWLGXMWf67IXgI.jpg"
   }
 ]
