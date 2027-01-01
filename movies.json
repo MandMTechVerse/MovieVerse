@@ -1,5 +1,26 @@
 [
   {
+    "id": "m10011",
+    "title": "Fantastic Beasts - The Secrets Of Dumbledore",
+    "year": "2022",
+    "quality": "1080p",
+    "poster": "https://image.tmdb.org/t/p/w1280/fOZ7mbaouTtpPhEbKcj8e8nfW4T.jpg"
+  },
+  {
+    "id": "m10010",
+    "title": "Fantastic Beasts - The Crimes Of Grindelwald",
+    "year": "2018",
+    "quality": "1080p",
+    "poster": "https://image.tmdb.org/t/p/w1280/chw8ehe1hMc7mxNfwwsaC1DuunL.jpg"
+  },
+  {
+    "id": "m10009",
+    "title": "Fantastic Beasts And Where To Find Them",
+    "year": "2016",
+    "quality": "1080p",
+    "poster": "https://image.tmdb.org/t/p/w1280/9v0n7bYVuIV8gD1jgAs6qQS445E.jpg"
+  },
+  {
     "id": "m10008",
     "title": "Harry Potter & The Deathly Hollows : Part 2",
     "year": "2011",
